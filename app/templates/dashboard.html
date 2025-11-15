@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="text-center text-success">Your Performance Dashboard</h2>
+
+<div class="row mt-4">
+
+  <div class="col-md-6">
+    <div class="card p-3 shadow-sm">
+      <h5>Total Questions Attempted</h5>
+      <p class="fs-3">{{ total }}</p>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card p-3 shadow-sm">
+      <h5>Accuracy</h5>
+      <p class="fs-3">{{ accuracy }}%</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="card mt-4 p-3 shadow-sm">
+  <h5>Skill Mastery Progress</h5>
+  <img src="/static/accuracy_plot.png" class="img-fluid mt-3">
+</div>
+
+{% endblock %}

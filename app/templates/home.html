@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="text-center mt-5">
+  <h1 class="display-5 fw-bold text-success">Welcome to the Adaptive Learning System</h1>
+  <p class="lead text-secondary mt-3">
+      Personalized questions selected using AI (Reinforcement Learning + Recommendation Engine)
+  </p>
+
+  <div class="mt-5">
+    <a href="/start/" class="btn btn-success btn-lg px-5 py-3">Start Adaptive Test</a>
+  </div>
+
+  <div class="mt-4">
+    <a href="/recommendations/" class="btn btn-outline-primary btn-lg me-3">Recommendations</a>
+    <a href="/dashboard/" class="btn btn-outline-dark btn-lg">Dashboard</a>
+  </div>
+</div>
+
+{% endblock %}

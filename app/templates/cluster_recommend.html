@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Cluster-Based Recommendations</h2>
+<p>Your weakest learning cluster contains these topics:</p>
+
+<ul>
+  {% for t in topics %}
+    <li>{{ t }}</li>
+  {% endfor %}
+</ul>
+
+<a href="/" class="btn btn-primary">Back to Home</a>
+{% endblock %}
